@@ -1,0 +1,3 @@
+interface Entrada {
+    String ingresarDatos();
+}
